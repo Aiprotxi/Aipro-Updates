@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.4",
-  "downloadUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.4/AI_PRO1.4.apk",
-  "changelog": "تحديث جديد لتطبيق AI PRO (الإصدار 1.4): تحسينات في الأداء وإصلاح الأخطاء.",
+  "versionCode": 6,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.6/AI_PRO1.5.apk",
+  "changelog": "تحديث واجهة عائمة رحلة جارية، تحسين تأثيرات الطقس والغيوم الواقعية، وضبط التجمّد التفاعلي الصباحي.",
   "forceUpdate": false
 }
