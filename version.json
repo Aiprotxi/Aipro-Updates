@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.9/AI_PROv1.9.apk",
-  "changelog": "تحديث AI PRO v1.9:\n• إطلاق نظام الدعم الفني الفوري المباشر داخل التطبيق مع بقاء المحادثة مفتوحة واستلام الردود لحظة بلحظة.\n• تطوير نظام الإشعارات والتنبيهات الفورية وإصلاح مشكلة حذف الإشعارات العالقة.\n• تحسينات عامة على سرعة الأداء والاستقرار العام للتطبيق.",
-  "forceUpdate": false
+  "versionCode": 10,
+  "versionName": "1.10",
+  "downloadUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.10/AI_PRO1.10.apk",
+  "forceUpdate": false,
+  "changelog": "تحديث 1.10: إضافة زر الدعم الفني وتعبئة البريد تلقائياً، دعم أكواد AIPRO-TRL- التجريبية (7 أيام)، إضافة بطاقتَي تكسي أوبر وكفو (قيد التطوير)، وتحسين فاحص التحديثات ومنع الكاش."
 }
