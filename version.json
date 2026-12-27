@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.10",
-  "downloadUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.10/AI_PRO1.10.apk",
-  "forceUpdate": false,
-  "changelog": "تحديث 1.10: إضافة زر الدعم الفني وتعبئة البريد تلقائياً، دعم أكواد AIPRO-TRL- التجريبية (7 أيام)، إضافة بطاقتَي تكسي أوبر وكفو (قيد التطوير)، وتحسين فاحص التحديثات ومنع الكاش."
+  "versionCode": 11,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.11/AI_PROv1.11.apk",
+  "forceUpdate": true,
+  "changelog": "تحديث إجباري مهم (v1.11): إصلاح مزامنة الاشتراكات وحالة الباقة مباشرة من السيرفر، مع تحسينات في الأداء والاستقرار."
 }
