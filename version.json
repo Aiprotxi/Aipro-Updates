@@ -1,7 +1,9 @@
 {
   "versionCode": 11,
   "versionName": "1.11",
+  "badge": "ترقية ملكية",
+  "title": "تحديث جديد — AI PRO",
   "apkUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.11/AI_PROv1.11.apk",
   "forceUpdate": true,
-  "changelog": "تحديث إجباري مهم (v1.11): إصلاح مزامنة الاشتراكات وحالة الباقة مباشرة من السيرفر، مع تحسينات في الأداء والاستقرار."
+  "changelog": "ترقية مهمة (v1.11): تحسين استقرار الحسابات ومزامنة الاشتراكات مباشرة من الخادم."
 }
