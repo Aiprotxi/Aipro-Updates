@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.11",
+  "versionCode": 12,
+  "versionName": "1.12",
   "badge": "ترقية ملكية",
   "title": "ترقية ملكية — AI PRO",
-  "apkUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.11/AI_PROv1.11.apk",
+  "apkUrl": "https://github.com/Aiprotxi/Aipro-Updates/releases/download/1.12/AI_PRO1.12.apk",
   "forceUpdate": true,
-  "changelog": "ترقية ملكية للإصدار 1.11: تحسين مزامنة الاشتراكات واستقرار التحميل من الخادم."
+  "changelog": "ترقية ملكية للإصدار 1.12: إضافة محادثة «عائلة AI-PRO» مع تبويبي الكل والمحافظة ونظام الإشعارات، وتطوير منطقة القراءة المتقدمة بدعم الصورتين المرجعيتين (مع وبدون خطة حوافز)، وتحسين حركة أيقونة المحادثة."
 }
